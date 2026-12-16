@@ -4,6 +4,7 @@
 ---
 
 - **[Alex.js](http://alexjs.com/):** Catch insensitive, inconsiderate writing. Whether your own or someone else’s writing, Alex helps you find gender favoring, polarizing, race related, religion inconsiderate, or another unequal phrasing.
+- **[BookTemplatesPro](https://www.booktemplatespro.com/):** Downloadable LaTeX book templates for independent authors, with coordinated interiors and covers, editable typography, sample PDFs to inspect before buying, and instructions for working with an AI coding assistant. Templates from $29; a local LaTeX setup or compatible online editor is required.
 - **[The Chicago Manual of Style](http://www.chicagomanualofstyle.org/home.html):** The Chicago Manual of Style Online is the venerable, time-tested guide to style, usage, and grammar in an accessible online format.
 - **[Chisel Editor](https://egonschiele.github.io/chisel-docs/):**  An AI-powered tool for writing books and stories.
 - **[Contributor Covenant](https://www.contributor-covenant.org/):** A code of conduct pledge, to respect and appreciate contributors and participants in open source projects.
