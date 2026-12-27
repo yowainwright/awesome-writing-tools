@@ -10,6 +10,7 @@
 - **[Danger](https://github.com/danger/danger):** Formalizes pull request ettiquette.
 - **[Grammarly](https://www.grammarly.com/):** Grammarly makes sure everything you type is clear and mistake-free. It even checks for plagiarism.
 - **[JigSaw](https://jigsaw.google.com/projects/):** A technology incubator focused on countering extremism and removing censorship online.
+- **[KDP Pre-Flight Inspector](https://velvetjourneys.github.io/kdp-preflight-inspector/):** A free, open-source (MIT) browser-local QA tool for authors and book publishers to verify print PDFs, 300 DPI cover/spine geometry, 50-byte UTF-8 keywords, EPUB 3 accessibility, and W3C TDMRep metadata before publishing (zero file uploads).
 - **[LanguageCheck](https://github.com/JohannesBuchner/languagecheck):** Analyses scientific papers written in LaTeX, offline or on overleaf. Analysis reports with suggestions for improvements include a list of common mistakes/ambiguities, tense consistency, a vs. an, spell check and paragraph topic sentences.
 - **[Markdownlint](https://github.com/markdownlint/markdownlint):** A tool to check markdown files and flag style issues.
   - **[Markdownlint-cli](https://github.com/igorshubovych/markdownlint-cli):** Provides a command line interface for MarkdownLint.
